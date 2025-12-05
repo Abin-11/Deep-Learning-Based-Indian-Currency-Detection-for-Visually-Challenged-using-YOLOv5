@@ -1,0 +1,2 @@
+# Deep-Learning-Based-Indian-Currency-Detection-for-Visually-Challenged-using-YOLOv5
+Indian Currency Detection project solves currency recognition challenges for the visually impaired. It features real-time camera detection and image upload via a Flask web app, with English/Hindi audio output. Training a YOLOv5 model ensures high accuracy and efficient, real-time processing, promoting financial independence and inclusion.
